@@ -1,0 +1,5 @@
+.venv
+venv/
+
+matriz.bin
+matriz.txt
